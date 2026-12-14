@@ -19,20 +19,14 @@ return {
 					layout_config = {
 						preview_height = 0.75,
 					},
-					mappings = {
-						i = { ["<C-s>"] = pickers.toggle_specs("live_grep") },
-						n = { ["<C-s>"] = pickers.toggle_specs("live_grep") },
-					},
+					mappings = pickers.mappings("live_grep"),
 				},
 				find_files = {
 					layout_strategy = "vertical",
 					layout_config = {
 						preview_height = 0.75,
 					},
-					mappings = {
-						i = { ["<C-s>"] = pickers.toggle_specs("find_files") },
-						n = { ["<C-s>"] = pickers.toggle_specs("find_files") },
-					},
+					mappings = pickers.mappings("find_files"),
 				},
 				git_status = {
 					layout_strategy = "vertical",
